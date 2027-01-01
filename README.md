@@ -5,7 +5,7 @@ One sentence: who this is for and what problem it solves.
 | | |
 |---|---|
 | **Team** | Refat Hasan (@refathasanabir), Team Lead · Ahmad Raiyan (@ahmadriyan126), Member · Rokeya Akter (@Anupama2410016), Member . Aninda Talukdar (@anindatalukdar2410506) 
-| **Jira board** | https://cse3422-schema-squad.atlassian.net/jira/software/projects/SS/boards/3 |
+| **Jira board** | https://cse3422-schema-squad-team.atlassian.net/jira/software/projects/SS/boards/4/backlog |
 | **Live app** | Added in Class 8 |
 | **Stack** | Frontend: … · Backend: … · Database: … · External API: … |
 | **Course** | UIU CSE 3422 Software Engineering Laboratory, Fall 2026 |
